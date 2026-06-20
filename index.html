@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 6 Months To Us ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg,#ffe6ee,#fff5f8);
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:3rem;
+    color:#ff4d88;
+    margin-bottom:15px;
+}
+
+header p{
+    max-width:600px;
+    font-size:1.2rem;
+}
+
+.memory{
+    width:90%;
+    max-width:800px;
+    margin:60px auto;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.memory img{
+    width:100%;
+    display:block;
+}
+
+.memory-content{
+    padding:25px;
+}
+
+.memory h2{
+    color:#ff4d88;
+    margin-bottom:10px;
+}
+
+.memory p{
+    font-size:1rem;
+}
+
+.footer{
+    text-align:center;
+    padding:80px 25px;
+}
+
+.footer h2{
+    color:#ff4d88;
+    margin-bottom:20px;
+}
+
+.footer p{
+    max-width:650px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.heart{
+    font-size:2rem;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.15);}
+    100%{transform:scale(1);}
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>❤️ Happy 6 Months To Us ❤️</h1>
+    <p>
+        Six months of memories, laughter, late-night calls,
+        sweet messages, and little moments that became
+        some of my favorite memories.
+    </p>
+</header>
+
+<!-- Birthday Wish -->
+<section class="memory">
+    <img src="birthday wish.jpg" alt="Birthday Wish">
+    <div class="memory-content">
+        <h2>🎂 My First Birthday Wish From You</h2>
+        <p>
+            The first birthday wish you ever gave me.
+            A memory I'll always keep close to my heart.
+        </p>
+    </div>
+</section>
+
+<!-- Good Morning Paragraphs -->
+<section class="memory">
+    <img src="paragraph 1.jpg" alt="Morning Paragraph">
+    <div class="memory-content">
+        <h2>☀️ Morning Paragraphs</h2>
+        <p>
+            Before I even opened my eyes, there would already
+            be a message waiting for me. Your words made my
+            mornings brighter.
+        </p>
+    </div>
+</section>
+
+<section class="memory">
+    <img src="paragraph 2.jpg" alt="Morning Paragraph">
+</section>
+
+<!-- Long Call -->
+<section class="memory">
+    <img src="long call.jpg" alt="8 Hour Call">
+    <div class="memory-content">
+        <h2>📞 8 Hours & 35 Minutes</h2>
+        <p>
+            The day we spent 8 hours and 35 minutes on a call.
+            We had so much to say that time simply disappeared.
+        </p>
+    </div>
+</section>
+
+<!-- White Shirt -->
+<section class="memory">
+    <img src="white shirt.jpg" alt="White Shirt">
+    <div class="memory-content">
+        <h2>🤍 The White Shirt</h2>
+        <p>
+            One of my favorite pictures of you.
+            I still think white looks amazing on you.
+        </p>
+    </div>
+</section>
+
+<!-- 11111 Steps -->
+<section class="memory">
+    <img src="1111.jpg" alt="11111 Steps">
+    <div class="memory-content">
+        <h2>✨ 11:11</h2>
+        <p>
+            You always wished me at 11:11.
+            So when your watch showed 1111 steps,
+            you couldn't resist sending it to me.
+        </p>
+    </div>
+</section>
+
+<!-- Song -->
+<section class="memory">
+    <img src="junoon.jpg" alt="Junoon Song">
+    <div class="memory-content">
+        <h2>🎵 Junoon</h2>
+        <p>
+            Some songs become memories.
+            This one always reminds me of us.
+        </p>
+    </div>
+</section>
+
+<section class="quiz">
+
+<h2>💕 Relationship Examination 💕</h2>
+
+<div class="question">
+<p>Will you marry me?</p>
+<button onclick="showMsg('Correct Answer ❤️')">Yes</button>
+<button onclick="showMsg('Correct Answer ❤️')">Also Yes</button>
+</div>
+
+<div class="question">
+<p>Do you love me?</p>
+<button onclick="showMsg('I knew it 😌❤️')">Of Course</button>
+<button onclick="showMsg('I knew it 😌❤️')">Absolutely</button>
+</div>
+
+<div class="question">
+<p>Are you stuck with me now?</p>
+<button onclick="showMsg('Forever ❤️')">Forever</button>
+<button onclick="showMsg('Forever ❤️')">Forever Forever</button>
+</div>
+
+<div class="question">
+<p>Who is the cutest?</p>
+<button onclick="showMsg('Correct 😌')">Avani</button>
+<button onclick="showMsg('Incorrect. Try again 😌')">Not Avani</button>
+</div>
+
+<div class="question">
+<p>Can you escape this relationship?</p>
+<button onclick="showMsg('Access Denied 😂❤️')">No</button>
+<button onclick="showMsg('Access Denied 😂❤️')">Definitely Not</button>
+</div>
+
+<div id="result"></div>
+
+</section>
+
+<section class="surprise">
+
+<h2>🎁 One Last Thing...</h2>
+
+<button class="surprise-btn" onclick="openSurprise()">
+Open Surprise ❤️
+</button>
+
+<p id="surpriseText"></p>
+
+</section>
+
+<script>
+function openSurprise(){
+document.getElementById("surpriseText").innerHTML =
+"Congratulations! 🎉❤️ You've unlocked another 6 months with me. No refunds. No returns. Forever yours. 😌💕";
+}
+</script>
+
+<h2>❤️ Happy 6 Months To Us ❤️</h2>
+
+<p>
+Thank you for every call, every paragraph,
+every laugh, every silly screenshot,
+and every memory we've shared.
+</p>
+
+<p>
+From birthday wishes and morning paragraphs
+to 8-hour calls and 11:11 moments,
+you've given me memories I'll always cherish.
+</p>
+
+<p>
+These six months flew by,
+but every moment became a memory
+I'll carry with me for a very long time.
+</p>
+
+<p>
+Here's to us,
+our memories,
+our inside jokes,
+and all the moments still waiting for us. ❤️
+</p>
+
+<h3>
+Love,<br>
+Avani ❤️
+</h3>
+
+<script>
+function showMsg(text){
+document.getElementById("result").innerHTML = text;
+}
+</script>
+
+</body>
+</html>
